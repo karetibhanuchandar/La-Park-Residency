@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://karetibhanuchandar.github.io/La-Park-Residency/sitemap.xml
